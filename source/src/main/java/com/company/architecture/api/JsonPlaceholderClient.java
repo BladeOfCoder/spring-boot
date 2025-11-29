@@ -11,6 +11,6 @@ public interface JsonPlaceholderClient {
     @GetMapping("todos")
     List<Todo> getTodos();
 
-    @GetMapping("todos/{id}")
-    Todo getTodo(@PathVariable int id);
+    // @GetMapping("todos/{id}")
+    // Todo getTodo(@PathVariable int id);
 }
