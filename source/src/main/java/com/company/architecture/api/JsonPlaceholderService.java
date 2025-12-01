@@ -14,7 +14,7 @@ public class JsonPlaceholderService {
         return jsonPlaceholderClient.getTodos();
     }
 
-    public Todo getTodo(final int id) {
-        return jsonPlaceholderClient.getTodo(id);
-    }
+    // public Todo getTodo(final int id) {
+    //     return jsonPlaceholderClient.getTodo(id);
+    // }
 }
