@@ -14,11 +14,11 @@ public class AuthService {
     private final JwtService jwtService;
     private final UserRepository userRepository;
 
-    // public String auth(final Auth auth) {
-    //     return userRepository
-    //         .findByUsername(auth.username())
-    //         .filter(user -> passwordEncoder.matches(auth.password(), user.getPassword()))
-    //         .map(jwtService::create)
-    //         .orElseThrow(() -> new ResponseStatusException(HttpStatus.UNAUTHORIZED, "auth.unauthorized"));
-    // }
+    public String auth(final Auth auth) {
+        return userRepository
+            .findByUsername(auth.username())
+            .filter(user -> passwordEncoder.matches(auth.password(), user.getPassword()))
+            .map(jwtService::create)
+            .orElseThrow(() -> new ResponseStatusException(HttpStatus.UNAUTHORIZED, "auth.unauthorized"));
+    }
 }
