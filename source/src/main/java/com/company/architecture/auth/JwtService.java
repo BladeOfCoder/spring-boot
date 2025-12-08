@@ -18,11 +18,11 @@ public class JwtService {
     private final JwtEncoder encoder;
     private final JwtDecoder decoder;
 
-    public String create(final User user) {
-        final var authorities = user.getAuthorities().stream().map(Enum::name).toArray(String[]::new);
-        final var claims = JwtClaimsSet.builder().subject(user.getId().toString()).claim("authorities", authorities).build();
-        return this.encoder.encode(JwtEncoderParameters.from(claims)).getTokenValue();
-    }
+    // public String create(final User user) {
+    //     final var authorities = user.getAuthorities().stream().map(Enum::name).toArray(String[]::new);
+    //     final var claims = JwtClaimsSet.builder().subject(user.getId().toString()).claim("authorities", authorities).build();
+    //     return this.encoder.encode(JwtEncoderParameters.from(claims)).getTokenValue();
+    // }
 
     public boolean verify(final String jwt) {
         try {
