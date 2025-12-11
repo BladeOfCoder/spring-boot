@@ -37,7 +37,7 @@ public class JwtService {
         return decoder.decode(jwt).getSubject();
     }
 
-    // public List<GrantedAuthority> getAuthorities(final String jwt) {
-    //     return AuthorityUtils.createAuthorityList(decoder.decode(jwt).getClaimAsStringList("authorities"));
-    // }
+    public List<GrantedAuthority> getAuthorities(final String jwt) {
+        return AuthorityUtils.createAuthorityList(decoder.decode(jwt).getClaimAsStringList("authorities"));
+    }
 }
